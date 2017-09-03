@@ -20,6 +20,7 @@ Download pianopad <here> and install it in your system. After that, start pianop
 
 **Step 3**: Set up the MIDI devices at pianopad
 You must select a few devices at the main window:
+
 - Launchpad Input: Select the MIDI input port from your Launchpad midi device.
 - Launchpad Output: Select the MIDI output port from your Launchpad midi device.
 - Virtual Midi Output: Select the MIDI port created at loopMIDI (the pianopad Virtual MIDI)
