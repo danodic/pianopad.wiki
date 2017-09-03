@@ -3,3 +3,13 @@ Using pianopad
 Pianopad works by getting the input from the Launchpad and translating it to whatever the current mode is mapping the key pressed to. Here is a diagram:
 
 .. figure:: https://github.com/danodic/pianopad/blob/master/doc/diagram-1.png
+
+The following steps should guide you through the setup of pianopad:
+
+**Step 1**: Installing and configuring loopMIDI
+Head to http://www.tobias-erichsen.de/software.html, download and install loopMIDI. (should have a standard install procedure)
+
+Open loopMIDI and create a new device by clicking on the button "+". Name the device any way you want, we'll be calling it "pianopad Virtual Midi" for the sake of this documentation:
+.. figure:: https://github.com/danodic/pianopad/blob/master/doc/loopMIDI.png
+
+**Step 2**: 
