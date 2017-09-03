@@ -13,4 +13,20 @@ Open loopMIDI and create a new device by clicking on the button "+". Name the de
 
 .. figure:: https://github.com/danodic/pianopad/blob/master/doc/loopMIDI.png
 
-**Step 2**: 
+**Step 2**: Start pianopad
+Download pianopad <here> and install it in your system. After that, start pianopad, you'll see the following window:
+
+<image here>
+
+**Step 3**: Set up the MIDI devices at pianopad
+You must select a few devices at the main window:
+- Launchpad Input: Select the MIDI input port from your Launchpad midi device.
+- Launchpad Output: Select the MIDI output port from your Launchpad midi device.
+- Virtual Midi Output: Select the MIDI port created at loopMIDI (the pianopad Virtual MIDI)
+
+**Step 4**: Setup the MIDI input at your DAW
+At the settings window in your DAW, you'll have to select the pianopad Virtual MIDI as your input device. If at any point your DAW asks you to choose which kind of device this input is, select anything that sounds like "Generic":
+
+.. figure:: https://github.com/danodic/pianopad/blob/master/doc/fl_studio.png
+
+After that, everything should be working fine.
