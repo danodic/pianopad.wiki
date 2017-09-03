@@ -10,6 +10,7 @@ The following steps should guide you through the setup of pianopad:
 Head to http://www.tobias-erichsen.de/software.html, download and install loopMIDI. (should have a standard install procedure)
 
 Open loopMIDI and create a new device by clicking on the button "+". Name the device any way you want, we'll be calling it "pianopad Virtual Midi" for the sake of this documentation:
+
 .. figure:: https://github.com/danodic/pianopad/blob/master/doc/loopMIDI.png
 
 **Step 2**: 
