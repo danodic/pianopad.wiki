@@ -6,6 +6,7 @@ Pianopad works by getting the input from the Launchpad and translating it to wha
 
 The following steps should guide you through the setup of pianopad:
 
+
 **Step 1**: Installing and configuring loopMIDI
 Head to http://www.tobias-erichsen.de/software.html, download and install loopMIDI. (should have a standard install procedure)
 
@@ -13,10 +14,12 @@ Open loopMIDI and create a new device by clicking on the button "+". Name the de
 
 .. figure:: https://github.com/danodic/pianopad/blob/master/doc/loopMIDI.png
 
+
 **Step 2**: Start pianopad
 Download pianopad <here> and install it in your system. After that, start pianopad, you'll see the following window:
 
 .. figure:: https://github.com/danodic/pianopad/blob/master/doc/pianopad1.png
+
 
 **Step 3**: Set up the MIDI devices at pianopad
 You must select a few devices at the main window:
@@ -25,9 +28,13 @@ You must select a few devices at the main window:
 - Launchpad Output: Select the MIDI output port from your Launchpad midi device.
 - Virtual Midi Output: Select the MIDI port created at loopMIDI (the pianopad Virtual MIDI)
 
+.. figure:: https://github.com/danodic/pianopad/blob/master/doc/pianopad2.png
+
+
 **Step 4**: Setup the MIDI input at your DAW
 At the settings window in your DAW, you'll have to select the pianopad Virtual MIDI as your input device. If at any point your DAW asks you to choose which kind of device this input is, select anything that sounds like "Generic":
 
 .. figure:: https://github.com/danodic/pianopad/blob/master/doc/fl_studio.png
+
 
 After that, everything should be working fine.
