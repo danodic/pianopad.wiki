@@ -16,7 +16,7 @@ Open loopMIDI and create a new device by clicking on the button "+". Name the de
 **Step 2**: Start pianopad
 Download pianopad <here> and install it in your system. After that, start pianopad, you'll see the following window:
 
-<image here>
+.. figure:: https://github.com/danodic/pianopad/blob/master/doc/pianopad1.png
 
 **Step 3**: Set up the MIDI devices at pianopad
 You must select a few devices at the main window:
