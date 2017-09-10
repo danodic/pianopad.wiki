@@ -1,3 +1,47 @@
+Usage
+=====
+Once pianopad is running, it can be operated completely from the launchpad (aside from device selection). There are three main sections:
+
+Piano Mode
+----
+By default, pianopad will be in the piano mode.
+
+Tapping the square keys will play send midi notes to the midi output device. Notes available will change accordingly to the mode selected. Each octave begins with a red note, meaning that this is the root note of the octave.
+
+Tap the < and > keys to change the root note. It is possible to change the root note to any of the 12 notes available in the chromatic scale. The position of the notes won't change if the root note is changed, only the notes themselves. Root note is change in increments of semitone.
+
+Tap the ^ and v keys to slide the keyboard up and down, in order to access higher or lower notes.
+
+Modes can have one or two columns. A mode with one column means that it will handle the launchpad keys as a single area. If it has 2 columns, notes are going to be grouped so that the first half of the launchpad extends to the second half beginning from the bottom. This is useful to play two-handed.
+
+In case you have favorite modes set ('User 1' and/or 'User 2' are blue) then tapping those keys will switch instantly to the favorite mode associated to the key.
+
+Tapping the 'Session' key will cycle through the modes. Holding the 'Session' key will enter the Mode Selection.
+
+Holding the 'Volume' key will enter Volume Selection mode. The Volume key will show up as Orange in case the volume is set to 100 (default). It will show as green in case it is less than 100 and red in case it is more than 100.
+
 .. figure:: https://github.com/danodic/pianopad/blob/master/doc/guide-1.png
+
+Mode Selection
+--------------
+When holding the 'Session' key, pianopad will switch to mode selection /mode/. Here you can change the modes and set favorites. Each mode is a type of scale/layout that has been loaded from the modes folder.
+
+If the user holds 'Session' and tap the < and > arrow keys, it will move across the modes available.
+
+Hold the 'User' key while holding the 'Session Key' and it will set the current mode as a favorite. This will work if the user already had the mode selected and is coming from the piano mode or if the user has just selected the mode using < and > keys.
+
+Release the session button to go back to the piano mode using the mode that is currently selected.
+
 .. figure:: https://github.com/danodic/pianopad/blob/master/doc/guide-2.png
+
+Volume Selection
+----------------
+When in Piano Mode, hold the 'Volume' key and pianopad will switch to volume/velocity selection mode. A volume meter will be displayed in the square keys and tapping at any of the keys will switch to the desired volume.
+
+Using the arrow keys will increase and decrease the volume. The orange key means the volume is 100. Red keys means volume is exceeding 100, between 100 and 127.
+
+Holding the 'User' keys will record the current volume as the favorite. The key will highlight as blue when a favorite is set. If you tap the 'User' key while the 'Volume' key is held down, it will change the current volume to whatever volume has been stored as favorite.
+
+Release the volume button to go back to the piano mode.
+
 .. figure:: https://github.com/danodic/pianopad/blob/master/doc/guide-3.png
