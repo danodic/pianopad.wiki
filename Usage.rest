@@ -1,5 +1,9 @@
 Usage
 =====
+
+.. contents::
+    :backlinks: none
+
 Once pianopad is running, it can be operated completely from the launchpad (aside from device selection). There are three main sections:
 
 Piano Mode
